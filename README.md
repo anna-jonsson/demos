@@ -1,2 +1,2 @@
-# demos
-demos of selected projects
+## demos
+demos of selected projects, nothing serious.

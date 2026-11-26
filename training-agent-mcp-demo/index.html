@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistral Vibe MCP Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="terminal">
+        <div class="terminal-header">
+            <div class="window-controls">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">bash — Mistral Vibe MCP Demo</span>
+            <div class="demo-actions">
+                <button id="btn-step1" class="action-btn">1. Run <code>vibe</code></button>
+                <button id="btn-step2" class="action-btn" disabled>2. Run <code>/coach-skill</code></button>
+                <button id="btn-reset" class="action-btn reset">Reset</button>
+            </div>
+        </div>
+
+        <div class="terminal-body" id="terminal-body">
+            <div id="history"></div>
+
+            <div class="input-line" id="input-line">
+                <span id="prompt-label"><span class="user">user@machine</span>:<span class="path">~</span>$ </span>
+                <input type="text" id="cmd-input" autocomplete="off" spellcheck="false"
+                    placeholder="Type 'vibe' and press Enter..." autofocus />
+            </div>
+        </div>
+    </div>
+    <script src="index.js" defer></script>
+</body>
+
+</html>
